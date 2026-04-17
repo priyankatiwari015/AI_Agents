@@ -1,7 +1,27 @@
 # Python-generated files
 __pycache__/
 *.py[oc]
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Build / distribution
 build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+.env
+
+# OS / system files
+.DS_Store
+
+# UV / package manager lock
+uv.lockbuild/
 dist/
 wheels/
 *.egg-info
