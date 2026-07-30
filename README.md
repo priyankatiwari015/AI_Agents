@@ -18,10 +18,10 @@ It combines embeddings, vector search, and large language models to answer quest
 ## Tech Stack
 
 - Python
-- LLMs (OpenAI / other models)
-- Vector database (ChromaDB or similar)
+- LLMs (OpenAI)
+- Vector database (ChromaDB)
 - RAG architecture
-- NumPy / Pandas (if used)
+- NumPy / Pandas
 
 ---
 
